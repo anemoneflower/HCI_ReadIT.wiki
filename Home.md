@@ -1,6 +1,6 @@
 Welcome to the HCI_ReadIT wiki!
 
-### 네모박스 rounding: 
+### Box border-radius: 
 20px
 
 ### Color: 
