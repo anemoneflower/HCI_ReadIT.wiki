@@ -10,4 +10,4 @@ Light Gray - #c4c4c4, rgb(196,196,196)
 Point Color - #F37022
 
 ### Font Family: 
-serif & sans serif + a
+Avenir & Helventica & serif & sans serif + a
