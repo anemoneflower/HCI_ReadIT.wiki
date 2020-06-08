@@ -11,3 +11,14 @@ Point Color - #F37022
 
 ### Font Family: 
 Avenir & Helventica & serif & sans serif + a
+
+
+
+### Customize configuration
+See [Configuration Reference](https://cli.vuejs.org/config/).
+
+## To start
+```
+vue ui
+```
+go to tasks -> serve -> run(실행) -> 앱 열기
